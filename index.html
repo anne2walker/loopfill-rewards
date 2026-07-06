@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>LoopFill Rewards</title>
+<style>
+:root{--green:#7FAE8C;--dark:#24382b;--blue:#AFC9E8;--bg:#F7FAF4;--card:#fff;--muted:#6f7c70}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--dark)}
+nav{height:72px;background:white;border-bottom:1px solid #e7eee6;display:flex;align-items:center;justify-content:space-between;padding:0 7vw;position:sticky;top:0;z-index:10}
+.logo{font-size:30px;letter-spacing:.5px;color:#6c8fbf;font-weight:500}.logo span{color:#7FAE8C}.links a{margin:0 22px;color:var(--dark);text-decoration:none;font-size:14px}
+.hero{min-height:78vh;background:linear-gradient(90deg,rgba(21,44,31,.58),rgba(21,44,31,.05)),url('assets/loopfill-machine.png');background-size:cover;background-position:center;display:flex;align-items:center;padding:7vw}
+.hero-card{max-width:600px;color:white}.hero h1{font-size:64px;line-height:.95;margin:0 0 22px}.hero p{font-size:20px;line-height:1.5}.btn{display:inline-block;background:#5d97cf;color:white;text-decoration:none;border-radius:35px;padding:16px 32px;margin-top:18px;font-weight:700}
+section{padding:70px 7vw}.title{text-align:center;font-size:42px;margin:0 0 35px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}.card{background:var(--card);border-radius:22px;padding:26px;box-shadow:0 10px 30px rgba(35,56,43,.08);border:1px solid #e9efe7}
+.card h3{margin:10px 0;color:var(--dark)}.card p{color:var(--muted);line-height:1.45}.stat{font-size:36px;font-weight:800;color:#5c8b64}
+.rewards{background:#b9d9d6}.phone{max-width:430px;margin:auto;background:white;border-radius:38px;padding:34px;box-shadow:0 25px 55px rgba(0,0,0,.14)}
+.points{display:flex;justify-content:space-between;align-items:center}.big{font-size:50px;font-weight:900;color:#5d8b62}.progress{height:14px;background:#e8efe8;border-radius:12px;overflow:hidden}.progress div{height:100%;width:82%;background:var(--green)}
+.reward{display:flex;justify-content:space-between;align-items:center;border:1px solid #edf1ed;border-radius:16px;padding:15px;margin:12px 0}.pill{background:#e8f3eb;color:#476b4c;border-radius:30px;padding:8px 12px;font-size:13px;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.step-num{width:38px;height:38px;border-radius:50%;background:#587a55;color:white;display:grid;place-items:center;font-weight:800}
+.cta{text-align:center;background:#e8f3eb;border-radius:34px;margin:40px 7vw;padding:55px}footer{text-align:center;padding:34px;color:#6c766b}
+
+.showcase{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+.showcase img{width:100%;border-radius:26px;box-shadow:0 18px 45px rgba(35,56,43,.14);border:1px solid #e5eee4}
+.badge{display:inline-block;background:#e8f3eb;color:#476b4c;border-radius:999px;padding:9px 14px;font-weight:800;margin-bottom:14px}
+@media(max-width:900px){.showcase{grid-template-columns:1fr}}
+@media(max-width:900px){.grid,.steps{grid-template-columns:1fr}.hero h1{font-size:46px}.links{display:none}}
+</style>
+</head>
+<body>
+<nav><div class="logo">loop<span>fill</span></div><div class="links"><a href="#home">Home</a><a href="#station">Station</a><a href="#rewards">Rewards</a><a href="#steps">How it works</a><a href="#impact">Impact</a></div></nav>
+<header class="hero" id="home"><div class="hero-card"><h1>Clean Without<br>The Waste</h1><p>Refill everyday essentials at LoopFill stations, reduce single-use plastic, and earn rewards every time you refill.</p><a class="btn" href="#rewards">View Rewards</a></div></header>
+
+<section id="station"><div class="showcase"><div><span class="badge">LoopFill Station</span><h2 class="title" style="text-align:left;margin-bottom:18px">Refills made simple</h2><p style="font-size:19px;line-height:1.6;color:var(--muted)">Use the LoopFill machine to choose a reusable jar, select your product, refill securely, and earn rewards every time.</p><a class="btn" href="#steps">See How It Works</a></div><img src="assets/loopfill-machine.png" alt="LoopFill refill machine in a modern laundry space"></div></section>
+
+<section id="communities"><h2 class="title">Our Communities</h2><div class="grid"><div class="card"><h3>University Students</h3><p>Affordable refills for busy students who want convenience without extra plastic waste.</p></div><div class="card"><h3>Grocery Shoppers</h3><p>Shop smarter by refilling only what you need during your regular grocery routine.</p></div><div class="card"><h3>Urban Dwellers</h3><p>Convenient refill stations in apartment buildings and shared spaces.</p></div><div class="card"><h3>Eco-Conscious Families</h3><p>Simple household swaps that reduce waste and support better habits.</p></div></div></section>
+<section class="rewards" id="rewards"><h2 class="title">LoopFill Rewards</h2><div class="phone"><p>Hello, Sarah 👋</p><h2>Welcome back!</h2><div class="points"><div><b>Points</b><div class="big">2,340</div></div><div><b>Saved</b><div class="stat">$94</div></div></div><div class="card" style="margin:25px 0"><h3>Your Impact</h3><p>🌱 37 plastic bottles saved<br>🌍 18 kg CO₂ reduced<br>🏆 52 total refills</p></div><h3>Progress to Gold</h3><div class="progress"><div></div></div><p>160 points until Gold Member</p><h3>Your Rewards</h3><div class="reward"><span>Free Laundry Refill</span><span class="pill">500 pts</span></div><div class="reward"><span>Free Glass Jar</span><span class="pill">800 pts</span></div><div class="reward"><span>$5 Grocery Voucher</span><span class="pill">1000 pts</span></div><a class="btn" href="#redeem" style="width:100%;text-align:center;background:#111">Redeem Now</a></div></section>
+<section id="steps"><h2 class="title">Step by Step</h2><div class="steps"><div class="card"><div class="step-num">1</div><h3>Choose a container</h3><p>Pick a recycled jar or a new reusable glass bottle.</p></div><div class="card"><div class="step-num">2</div><h3>Select your product</h3><p>Choose detergent, dish soap, shampoo, conditioner, body wash or hand soap.</p></div><div class="card"><div class="step-num">3</div><h3>Place your jar</h3><p>The correct section lights up. Place your jar in the highlighted filling bay.</p></div><div class="card"><div class="step-num">4</div><h3>Choose amount</h3><p>Select how many mL you want and confirm.</p></div><div class="card"><div class="step-num">5</div><h3>Fill securely</h3><p>The magnetic lock secures the door while your product fills automatically.</p></div><div class="card"><div class="step-num">6</div><h3>Earn rewards</h3><p>Scan your rewards QR code, pay securely and collect your points.</p></div></div></section>
+<section id="impact"><h2 class="title">Our Sustainability Edge</h2><div class="grid"><div class="card"><h3>Plastic Reduction</h3><p>Refill stations help eliminate unnecessary single-use packaging.</p></div><div class="card"><h3>Lower Emissions</h3><p>Bulk refills reduce repeated packaging and transport waste.</p></div><div class="card"><h3>Circular Economy</h3><p>Reusable jars stay in circulation for longer.</p></div><div class="card"><h3>Rewarded Habits</h3><p>Customers earn points for making sustainable choices.</p></div></div></section>
+<div class="cta" id="redeem"><h2>Join the Movement</h2><p>Scan your LoopFill rewards QR code at any station to track refills, points and plastic-waste reduction.</p><a class="btn" href="#rewards">View My Rewards</a></div><footer>loopfill · refill · reuse · repeat</footer>
+</body></html>
